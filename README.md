@@ -104,6 +104,7 @@ See [remarkable.guide](https://remarkable.guide/tech/factory-reset.html) for mor
 - [DOOMarkable](https://github.com/LinusCDE/doomarkable) - Play DOOM on the reMarkable 1.
 - [minesweeper](https://rmkit.dev/apps/minesweeper) - A mine detection game.
 - [recrossable](https://github.com/sandsmark/recrossable) - Crossword game with simplistic handwriting recognition and automatic generation of crosswords.
+- [reGames](https://github.com/weyfy/reGames) - More than seventy offline games for the reMarkable Paper Pro in one AppLoad app: chess, go, card games and puzzles, many for two tablets.
 - [retris](https://github.com/LinusCDE/retris) - Play a clone of the popular block stacking game with either buttons or swipe guestures.
 
 ### Launchers
