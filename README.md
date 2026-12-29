@@ -150,6 +150,7 @@ See [remarkable.guide](https://remarkable.guide/tech/factory-reset.html) for mor
 
 - [blank_slate_pdf](https://github.com/sowcow/blank_slate_pdf) - Flexible PDFs for nested lists or experiments with no predefined template, separate simple calendar, customization using ruby code.
 - [latex-yearly-planner](https://github.com/kudrykv/latex-yearly-planner) - PDF planner designed for e-ink devices.
+- [Meeting & Decision Book](https://inkdesk-notes.itch.io/meeting-decision-book-sample) - Free, undated meeting notebook as a linked PDF sized for reMarkable 2, not yet tested on a device.
 - (Unmaintained) [ReCalendar](https://github.com/klimeryk/recalendar) - Highly customizable calendar generator in PHP optimized for reMarkable.
 - [reMarkable-bujo](https://github.com/vonneudeck/remarkable-bujo) - "Bullet Journal" templates.
 - [remarkable-engineering](https://gitlab.com/asciipip/remarkable-engineering) - Engineering-style grid templates.
