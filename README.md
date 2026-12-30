@@ -303,6 +303,7 @@ See [remarkable.guide](https://remarkable.guide/tech/factory-reset.html) for mor
 - [neofetch](https://github.com/rM-self-serve/neofetch-rM) - A command-line system information tool written in bash 3.2+.
 - [nix-remarkable](https://github.com/siraben/nix-remarkable) - Nix expressions for the reMarkable tablet leveraging the company's toolchain.
 - [paper2reMarkable](https://github.com/GjjvdBurg/paper2remarkable) - Download an academic paper or HTML article, crop it, and send it to the reMarkable with a single command.
+- [PaperToEPUB](https://papertoepub.com/pdf-to-remarkable-note-margin) - Visual reflow of 2-column academic/arXiv PDFs into selectable 1-column 3:4 note-margin PDFs for reMarkable (5 pages free, paid packs).
 - [Parabola-rM](http://www.davisr.me/projects/parabola-rm/) - A Desktop GNU/Linux-libre replacement OS with fast partial refreshing and USB OTG.
 - [pdf2rmnotebook](https://github.com/JCN-9000/pdf2rmnotebook) - Creates a reMarkable Notebook from multiple PDF files.
 - [pocket2rm](https://github.com/glidergeek/pocket2rm) - Synchronize articles from read-later platform pocket in PDF and epub.
