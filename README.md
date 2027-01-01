@@ -164,6 +164,7 @@ See [remarkable.guide](https://remarkable.guide/tech/factory-reset.html) for mor
 ### Template Builders
 
 - [Daily Journal / Wardley Maps / Figma template](https://www.figma.com/community/file/1389237140795352688) - A daily planner/journal, Wardley Map, and forkable general starter kit for building custom templates with Figma.
+- [E-Ink Planner PDF](https://planer.pitufo-holdings.de/en/e-ink-planner-pdf/) - Generate hyperlinked planner PDFs in reMarkable page sizes, with your own events from an .ics file.
 - [ReCalendar.me](https://recalendar.me/) - Highly customizable online calendar generator optimized for reMarkable.
 - [Remarkable Grid Template Generator](https://xosh.org/remarkable-grid-template/) - Generate pixel perfect line grid and dotted grid templates
 - [Remarkably Planner Builder](https://remarkably-organized.pages.dev/) - Generate hyperlinked pdf planners
