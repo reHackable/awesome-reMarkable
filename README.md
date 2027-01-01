@@ -105,6 +105,7 @@ See [remarkable.guide](https://remarkable.guide/tech/factory-reset.html) for mor
 - [minesweeper](https://rmkit.dev/apps/minesweeper) - A mine detection game.
 - [recrossable](https://github.com/sandsmark/recrossable) - Crossword game with simplistic handwriting recognition and automatic generation of crosswords.
 - [retris](https://github.com/LinusCDE/retris) - Play a clone of the popular block stacking game with either buttons or swipe guestures.
+- [Squiggle Party](https://github.com/CitizenOneX/squiggle-party) - A party game of twenty quick drawing mini-games for one to eight players, who pass the reMarkable 1 round.
 
 ### Launchers
 
